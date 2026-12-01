@@ -8,6 +8,10 @@
       "type": "http",
       "url": "https://mcp.sanity.io",
       "headersHelper": "node scripts/sanity-mcp-headers.mjs"
+    },
+    "Neon": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp"
     }
   }
 }
